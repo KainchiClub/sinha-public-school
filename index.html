@@ -1,0 +1,519 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#6e1d24">
+  <meta name="description" content="Sinha Public School, Madhubani, Purnia — A Unit of Snehshowana Educational & Cultural Trust. 15+ Years of Academic Excellence, Parent Portal, Notices & Admissions.">
+  <title>SINHA PUBLIC SCHOOL | Madhubani, Purnia</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <!-- Top Notice Strip -->
+  <div class="top-strip">
+    <div class="container top-strip-inner">
+      <span>REG. CODE: BE1/PRP2410071 • MADHUBANI, PURNEA, BIHAR</span>
+      <div class="top-strip-links">
+        <a href="#notices">Academic Calendar 2026–27</a>
+        <span>•</span>
+        <a href="#admission">Admissions Open (Nursery – Class X)</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Header -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="#top">
+        <div class="brand-crest">SPS</div>
+        <div class="brand-text">
+          <strong>SINHA PUBLIC SCHOOL</strong>
+          <span>Madhubani, Purnia • Est. 15+ Years</span>
+        </div>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Main Navigation">
+        <a href="#about">About</a>
+        <a href="#campus">Campus &amp; Facilities</a>
+        <a href="#notices">Notices &amp; Dates</a>
+        <a href="#admission">Admissions</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="btn btn-outline-maroon" id="openPortalBtn" type="button">
+          Parent Portal <span class="badge-pin">PIN: 1234</span>
+        </button>
+        <a class="btn btn-maroon" href="#admission">Enquire Now</a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu" type="button">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-nav" id="mobileNav">
+      <a href="#about">About School</a>
+      <a href="#campus">Campus &amp; Facilities</a>
+      <a href="#notices">Notices &amp; Exam Dates</a>
+      <a href="#admission">Admission Enquiry</a>
+      <button class="btn btn-maroon full-w" id="mobilePortalBtn" type="button">Open Parent Portal (PIN: 1234)</button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="trust-pill">A Unit of Snehshowana Educational &amp; Cultural Trust</div>
+          <h1>Building Strong Foundations for <em>15+ Years</em> in Purnia.</h1>
+          <p class="hero-lead">
+            Disciplined academics, caring faculty, spacious assembly courtyard, and a transparent digital portal for parents—all in a safe, nurturing campus at Madhubani, Purnia.
+          </p>
+          <div class="hero-ctas">
+            <a href="#admission" class="btn btn-maroon btn-lg">Apply for Admission 2026–27 ↗</a>
+            <button type="button" class="btn btn-cream btn-lg" id="heroPortalBtn">Parent Login (Fee &amp; Result)</button>
+          </div>
+          <div class="hero-metrics">
+            <div>
+              <strong>15+ Yrs</strong>
+              <span>Trusted Legacy</span>
+            </div>
+            <div>
+              <strong>Nur–X</strong>
+              <span>Structured Curriculum</span>
+            </div>
+            <div>
+              <strong>100%</strong>
+              <span>Parent Portal Access</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-media">
+          <div class="campus-showcase-card">
+            <div class="showcase-tabs">
+              <button class="sc-tab active" data-img="gate.png" data-fallback="https://images.unsplash.com/photo-1580582932707-520aed937b7b?auto=format&fit=crop&w=1400&q=85" data-caption="Main Entrance Gate • Sinha Public School, Madhubani, Purnia" type="button">Main Gate</button>
+              <button class="sc-tab" data-img="campus.png" data-fallback="https://images.unsplash.com/photo-1562774053-701939374585?auto=format&fit=crop&w=1400&q=85" data-caption="Three-Storey Academic Block & Open Assembly Courtyard" type="button">Campus &amp; Courtyard</button>
+              <button class="sc-tab" data-img="classroom.png" data-fallback="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=1400&q=85" data-caption="Interactive Classroom Activity & Guided Learning" type="button">Classroom</button>
+              <button class="sc-tab" data-img="faculty.png" data-fallback="https://images.unsplash.com/photo-1524178232363-1fb2b075b655?auto=format&fit=crop&w=1400&q=85" data-caption="Dedicated & Experienced Teaching Faculty" type="button">Our Faculty</button>
+            </div>
+            <div class="showcase-img-wrap">
+              <img id="heroShowcaseImg" src="gate.png" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1580582932707-520aed937b7b?auto=format&fit=crop&w=1400&q=85';" alt="Sinha Public School Campus">
+            </div>
+            <div class="showcase-caption">
+              <span id="heroShowcaseCaption">Main Entrance Gate • Sinha Public School, Madhubani, Purnia</span>
+              <span class="live-dot">● Campus Verified</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About & Dress Code / Identity Strip -->
+    <section class="about-section" id="about">
+      <div class="container about-grid">
+        <div class="about-text">
+          <span class="section-eyebrow">ABOUT THE INSTITUTION</span>
+          <h2>Tradition of Discipline, Care &amp; Modern Learning.</h2>
+          <p>
+            For over fifteen years, <strong>Sinha Public School</strong> (Madhubani, Purnia) has focused on conceptual clarity, moral values, and individual attention for every student. From foundational years to senior classes, our teachers work closely with families so every child progresses with confidence.
+          </p>
+          <div class="uniform-card">
+            <div class="uniform-swatches">
+              <span class="swatch peach" title="Peach-Pink Shirt"></span>
+              <span class="swatch navy" title="Navy Blue Tunic/Trousers"></span>
+              <span class="swatch maroon" title="Campus Maroon Trim"></span>
+            </div>
+            <div>
+              <strong>Official School Dress Code</strong>
+              <p>Soft Peach-Pink Collared Shirt paired with Navy-Blue Tunic / Trousers, Striped School Belt &amp; Student ID Card.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-highlights">
+          <div class="highlight-box">
+            <span class="hb-num">01</span>
+            <h3>Activity-Based Classrooms</h3>
+            <p>Hands-on craft, reading, and interactive sessions where teachers guide students personally at every desk.</p>
+          </div>
+          <div class="highlight-box">
+            <span class="hb-num">02</span>
+            <h3>Experienced &amp; Caring Faculty</h3>
+            <p>A dedicated team of trained teachers mentoring students across academics, discipline, and co-curricular growth.</p>
+          </div>
+          <div class="highlight-box">
+            <span class="hb-num">03</span>
+            <h3>Digital Parent Transparency</h3>
+            <p>Instant online access to exam dates, holiday calendars, fee status, and term results—no missed diary notes.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Campus & Facilities Gallery -->
+    <section class="campus-section" id="campus">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-eyebrow">CAMPUS &amp; INFRASTRUCTURE</span>
+            <h2>Designed for Safe, All-Round Growth.</h2>
+          </div>
+          <p>Explore our academic block, assembly ground, classrooms, playground, and student care facilities.</p>
+        </div>
+
+        <div class="facility-grid">
+          <article class="facility-card">
+            <div class="facility-img">
+              <img src="campus.png" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1562774053-701939374585?auto=format&fit=crop&w=1000&q=85';" alt="Assembly Ground and Academic Building">
+              <span class="facility-tag">ASSEMBLY GROUND</span>
+            </div>
+            <div class="facility-body">
+              <h3>Spacious Assembly Courtyard</h3>
+              <p>Wide paved courtyard enclosed by our three-storey cream &amp; maroon campus for morning prayers, PT drills, and annual functions.</p>
+            </div>
+          </article>
+
+          <article class="facility-card">
+            <div class="facility-img">
+              <img src="classroom.png" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=1000&q=85';" alt="Students in Classroom">
+              <span class="facility-tag">CLASSROOMS</span>
+            </div>
+            <div class="facility-body">
+              <h3>Ventilated &amp; Interactive Classrooms</h3>
+              <p>Bright, airy rooms with teacher-guided group activities, craft sessions, and attentive seating.</p>
+            </div>
+          </article>
+
+          <article class="facility-card">
+            <div class="facility-img">
+              <img src="faculty.png" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1524178232363-1fb2b075b655?auto=format&fit=crop&w=1000&q=85';" alt="Sinha Public School Faculty">
+              <span class="facility-tag">FACULTY TEAM</span>
+            </div>
+            <div class="facility-body">
+              <h3>Dedicated Teaching Staff</h3>
+              <p>Committed educators fostering discipline, cultural values, and strong academic outcomes for over 15 years.</p>
+            </div>
+          </article>
+
+          <article class="facility-card">
+            <div class="facility-img">
+              <img src="playground.png" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1575361204480-aadea25e6e68?auto=format&fit=crop&w=1000&q=85';" alt="School Playground and Sports">
+              <span class="facility-tag">PLAYGROUND</span>
+            </div>
+            <div class="facility-body">
+              <h3>Playground &amp; Physical Education</h3>
+              <p>Dedicated outdoor play and sports sessions to build teamwork, stamina, and healthy daily habits.</p>
+            </div>
+          </article>
+
+          <article class="facility-card">
+            <div class="facility-img">
+              <img src="medical.png" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&w=1000&q=85';" alt="Medical and Rest Room">
+              <span class="facility-tag">MEDICAL &amp; REST ROOM</span>
+            </div>
+            <div class="facility-body">
+              <h3>Medical Care &amp; Student Rest Room</h3>
+              <p>First-aid equipped health &amp; rest room on campus for immediate care and comfort during school hours.</p>
+            </div>
+          </article>
+
+          <article class="facility-card">
+            <div class="facility-img">
+              <img src="lab.png" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1000&q=85';" alt="Computer and Science Lab">
+              <span class="facility-tag">SMART &amp; COMPUTER LAB</span>
+            </div>
+            <div class="facility-body">
+              <h3>Computer &amp; Practical Learning Lab</h3>
+              <p>Structured digital literacy and practical lab demonstrations preparing students for modern examinations.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Notices, Exam Dates & Holiday Calendar -->
+    <section class="notices-section" id="notices">
+      <div class="container notices-grid">
+        <div class="notice-board">
+          <div class="nb-head">
+            <div>
+              <span class="section-eyebrow">PARENT NOTICE BOARD</span>
+              <h2>Latest Circulars &amp; Updates</h2>
+            </div>
+            <span class="nb-badge">Updated Live</span>
+          </div>
+          <div class="notice-list" id="noticeList">
+            <!-- Populated by script.js -->
+          </div>
+        </div>
+
+        <div class="calendar-card">
+          <span class="section-eyebrow">ACADEMIC SCHEDULE 2026–27</span>
+          <h3>Important Dates &amp; PTM</h3>
+          <ul class="date-list">
+            <li>
+              <div class="date-box"><strong>18</strong><span>DEC</span></div>
+              <div>
+                <h4>Winter Term Assessment Begins</h4>
+                <p>Classes I to X • Reporting time 8:45 AM sharp</p>
+              </div>
+            </li>
+            <li>
+              <div class="date-box"><strong>28</strong><span>DEC</span></div>
+              <div>
+                <h4>Parent-Teacher Meeting (PTM)</h4>
+                <p>10:00 AM – 1:30 PM • Report card &amp; progress review</p>
+              </div>
+            </li>
+            <li>
+              <div class="date-box"><strong>01</strong><span>JAN</span></div>
+              <div>
+                <h4>Winter Vacation &amp; New Year Break</h4>
+                <p>School reopens on 06 Jan with regular winter timings</p>
+              </div>
+            </li>
+            <li>
+              <div class="date-box"><strong>15</strong><span>JAN</span></div>
+              <div>
+                <h4>New Session Admission Assessment</h4>
+                <p>Nursery to Class IX • Campus visit &amp; interaction</p>
+              </div>
+            </li>
+          </ul>
+          <button class="btn btn-outline-maroon full-w" id="calendarPortalBtn" type="button">Check Student Fee &amp; Result in Portal →</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Admission & Parent Helpdesk -->
+    <section class="admission-section" id="admission">
+      <div class="container admission-grid">
+        <div class="admission-info">
+          <span class="section-eyebrow light">ADMISSIONS &amp; PARENT HELPDESK</span>
+          <h2>Give Your Child a Strong Start at Sinha Public School.</h2>
+          <p>
+            Have a question about admissions, transport routes, fee structure, or exam schedules? Submit an enquiry below or connect directly with our school office on WhatsApp or Call.
+          </p>
+          <div class="contact-cards">
+            <div class="c-card">
+              <strong>Campus Address</strong>
+              <span>Madhubani, Purnia, Bihar (Reg. Code: BE1/PRP2410071)</span>
+            </div>
+            <div class="c-card">
+              <strong>Office Timings</strong>
+              <span>Monday – Saturday • 8:30 AM to 3:30 PM</span>
+            </div>
+          </div>
+          <div class="direct-btns">
+            <a class="btn btn-cream" href="tel:+919800000000">Call School Office</a>
+            <a class="btn btn-whatsapp" id="directWhatsappLink" href="https://wa.me/919800000000?text=Hello%20Sinha%20Public%20School%2C%20I%20want%20information%20regarding%20admission." target="_blank" rel="noopener">WhatsApp Helpdesk ↗</a>
+          </div>
+        </div>
+
+        <form class="enquiry-form" id="enquiryForm">
+          <h3>Online Admission / Parent Query</h3>
+          <p>Fill details below to send an instant enquiry to the school office.</p>
+
+          <label>
+            Student's Full Name
+            <input type="text" id="enqStudent" placeholder="e.g. Aarav Kumar" required>
+          </label>
+
+          <div class="form-row">
+            <label>
+              Class Applying For
+              <select id="enqClass" required>
+                <option value="Nursery / LKG / UKG">Nursery / LKG / UKG</option>
+                <option value="Class I – V">Class I – V</option>
+                <option value="Class VI – VIII">Class VI – VIII</option>
+                <option value="Class IX – X">Class IX – X</option>
+              </select>
+            </label>
+            <label>
+              Parent Mobile Number
+              <input type="tel" id="enqPhone" placeholder="10-digit mobile number" required>
+            </label>
+          </div>
+
+          <label>
+            Parent Name &amp; Question / Note
+            <textarea id="enqNote" rows="3" placeholder="Ask about admission, fee structure, bus route, or PTM..."></textarea>
+          </label>
+
+          <button type="submit" class="btn btn-maroon full-w btn-lg">Submit &amp; Send on WhatsApp ↗</button>
+          <small class="form-hint" id="enquiryStatus">Direct office response during school hours.</small>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <div class="footer-brand">SINHA PUBLIC SCHOOL</div>
+        <p>A Unit of Snehshowana Educational &amp; Cultural Trust.<br>Madhubani, Purnia, Bihar • Reg. Code: BE1/PRP2410071</p>
+      </div>
+      <div class="footer-col">
+        <strong>Quick Links</strong>
+        <a href="#about">About School</a>
+        <a href="#campus">Campus &amp; Facilities</a>
+        <a href="#notices">Notice Board</a>
+        <a href="#admission">Admissions</a>
+      </div>
+      <div class="footer-col">
+        <strong>Digital Services</strong>
+        <button type="button" class="link-btn" id="footerPortalBtn">Parent Portal Login</button>
+        <a href="#notices">Exam &amp; Holiday Calendar</a>
+        <a href="#admission">Fee &amp; Admission Enquiry</a>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>© 2026 Sinha Public School, Madhubani, Purnia. All Rights Reserved.</span>
+      <span>15+ Years of Educational Excellence</span>
+    </div>
+  </footer>
+
+  <!-- Parent Portal Modal -->
+  <div class="modal-backdrop" id="portalBackdrop"></div>
+  <div class="portal-modal" id="portalModal" aria-hidden="true" role="dialog" aria-labelledby="portalTitle">
+    <div class="portal-header">
+      <div>
+        <span class="portal-eyebrow">SINHA PUBLIC SCHOOL • DIGITAL ERP DEMO</span>
+        <h3 id="portalTitle">Parent &amp; Student Portal</h3>
+      </div>
+      <button class="portal-close" id="closePortalBtn" type="button" aria-label="Close Portal">×</button>
+    </div>
+
+    <!-- Step 1: Login Screen -->
+    <div class="portal-body" id="portalLoginView">
+      <div class="demo-tip">
+        <strong>Demo Access:</strong> Enter Admission No. <code>SPS-104</code> (or any ID) and PIN <code>1234</code> to preview student fees, exam results, and bulk school updates.
+      </div>
+      <form id="portalLoginForm" class="portal-form">
+        <label>
+          Student Admission / Roll Number
+          <input type="text" id="loginAdmNo" value="SPS-104" required>
+        </label>
+        <label>
+          Parent Security PIN
+          <input type="password" id="loginPin" value="1234" maxlength="6" placeholder="Enter 1234" required>
+        </label>
+        <p class="login-error" id="loginError"></p>
+        <button type="submit" class="btn btn-maroon full-w btn-lg">Unlock Student Dashboard →</button>
+      </form>
+    </div>
+
+    <!-- Step 2: Logged-in Dashboard -->
+    <div class="portal-body hidden" id="portalDashboardView">
+      <div class="student-banner">
+        <div>
+          <span class="st-badge">ACTIVE STUDENT • SESSION 2026–27</span>
+          <h4 id="stNameDisplay">Ananya Kumari (Class VI – Section A)</h4>
+          <p id="stMetaDisplay">Admission No: SPS-104 • Father: Mr. Rajesh Kumar • Roll No: 12</p>
+        </div>
+        <button type="button" class="btn btn-outline-maroon btn-sm" id="portalLogoutBtn">Logout</button>
+      </div>
+
+      <div class="portal-tabs">
+        <button type="button" class="p-tab active" data-ptab="fees">1. Fee Structure &amp; Status</button>
+        <button type="button" class="p-tab" data-ptab="results">2. Exam Results</button>
+        <button type="button" class="p-tab" data-ptab="admin">3. School Bulk Update (Demo)</button>
+      </div>
+
+      <!-- Tab 1: Fee Structure & Ledger -->
+      <div class="p-panel active" id="panel-fees">
+        <div class="summary-cards">
+          <div class="sum-card paid">
+            <span>Total Paid (2026–27)</span>
+            <strong id="feePaidTotal">₹14,400</strong>
+            <small>Apr – Nov Cleared</small>
+          </div>
+          <div class="sum-card due">
+            <span>Current Balance Due</span>
+            <strong id="feeDueTotal">₹1,800</strong>
+            <small>December Tuition Fee</small>
+          </div>
+          <div class="sum-card info">
+            <span>Monthly Tuition (Class VI)</span>
+            <strong>₹1,800 / mo</strong>
+            <small>Includes Lab &amp; Activity</small>
+          </div>
+        </div>
+
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Month / Term</th>
+                <th>Fee Head</th>
+                <th>Amount</th>
+                <th>Receipt / Date</th>
+                <th>Status</th>
+              </tr>
+            </thead>
+            <tbody id="feeTableBody">
+              <!-- Populated by JS -->
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- Tab 2: Results -->
+      <div class="p-panel" id="panel-results">
+        <div class="result-head">
+          <div>
+            <strong>Half-Yearly Examination Report (2026–27)</strong>
+            <span>Class VI – A • Published via School Bulk Sheet</span>
+          </div>
+          <div class="score-pill" id="resultPercentPill">88.4% • Grade A+</div>
+        </div>
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Subject</th>
+                <th>Max Marks</th>
+                <th>Marks Obtained</th>
+                <th>Grade</th>
+                <th>Remarks</th>
+              </tr>
+            </thead>
+            <tbody id="resultTableBody">
+              <!-- Populated by JS -->
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- Tab 3: School Office Bulk Update Demo -->
+      <div class="p-panel" id="panel-admin">
+        <div class="admin-note">
+          <strong>Zero Manual Photo Upload Needed:</strong> School staff can update 1,000+ students at once by uploading their regular Excel/CSV sheet or publishing instant notices/admissions below.
+        </div>
+
+        <div class="admin-grid">
+          <div class="admin-card">
+            <h5>Quick Fee / Admission Update</h5>
+            <button type="button" class="btn btn-maroon btn-sm full-w" id="markDecPaidBtn">Mark December Fee as Paid (Live Demo)</button>
+            <p class="small-muted">Instantly updates the parent's fee ledger &amp; receipt number.</p>
+          </div>
+
+          <div class="admin-card">
+            <h5>Publish Live Notice on Website</h5>
+            <input type="text" id="newNoticeInput" placeholder="e.g. Tomorrow school timing 9:30 AM">
+            <button type="button" class="btn btn-cream btn-sm full-w" id="publishNoticeBtn">Publish to Notice Board</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast">Updated</div>
+</body>
+</html>
